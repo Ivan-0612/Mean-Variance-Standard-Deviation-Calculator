@@ -1,0 +1,42 @@
+
+# Operating System Files
+.DS_Store             # Mac OS X folder settings
+Thumbs.db             # Windows generated image files
+ehthumbs.db
+
+# Environment and Dependency Files (Python/Virtual Environments)
+venv/                 # Virtual environment directories
+.venv/
+env/
+/lib/
+/include/
+/bin/
+
+# Compiled Python Files and Build Artifacts
+*.pyc                 # Compiled Python files
+__pycache__/          # Bytecode cache directory
+.ipynb_checkpoints    # Jupyter Notebook checkpoints
+build/
+dist/
+*.egg-info/
+.coverage
+
+# IDE and Editor Files (e.g., VS Code, PyCharm)
+.idea/                # PyCharm project files
+.vscode/              # VS Code settings (unless shared configuration)
+*.swp                 # Vim/Vim swap files
+
+# Data, Logs, and Sensitive Files
+# Sensitive credentials or config files
+.env
+.secrets
+config.ini
+
+# Database files
+*.sqlite3
+
+# Log files and temporary data
+*.log
+*.tmp
+/data/                
+/output/              
