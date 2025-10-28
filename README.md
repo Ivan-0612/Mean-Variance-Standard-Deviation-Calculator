@@ -1,6 +1,6 @@
 # Calculadora de Estadísticas Matriciales
 
-## 📝 Descripción
+## 📝 Description
 
 This project consists of a simple function called `calculate()` that performs a complete statistical analysis on a list of numbers.
 
