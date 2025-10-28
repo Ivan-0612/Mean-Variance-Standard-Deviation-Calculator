@@ -1,4 +1,4 @@
-# Calculadora de Estadísticas Matriciales
+# Matrix Statistics Calculator
 
 ## 📝 Description
 
